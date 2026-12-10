@@ -1,0 +1,12 @@
+.title {
+  font-style: italic;
+}
+
+.red {
+  color: red;
+  /* composes: title; */
+}
+
+.green {
+  color: green;
+}

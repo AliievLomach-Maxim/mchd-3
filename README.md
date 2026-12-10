@@ -1,5 +1,8 @@
 # Module-01
 
+<details>
+<summary>Less-01</summary>
+
 ## Less-01
 
 - Знайомство
@@ -27,3 +30,25 @@
 - Значення, що не відображаются
 - Колекції
 - Children (optional)
+
+</details>
+
+<details>
+<summary>Less-02</summary>
+
+- Вбудовані стилі
+- Ванльний CSS
+- CSS-модулі
+  - Використання
+  - Композиція класів
+  - Бібліотека clsx
+  - Властивість composes
+- Повторне використання стилів
+- props.children
+- Нормалізація стилів `modern-normalize`
+- Білбліотека React Icons
+- `https://icomoon.io/`
+
+</details>
+<br/>
+<br/>

@@ -1,43 +1,37 @@
-import './App.css'
-import products from '../product-db.json'
-import ProductCard from './components/ProductCard/ProductCard'
+// import './App.css'
+import css from './App.module.css'
+import Button from './components/Button/Button'
+import TestCard from './components/TestCard/TestCard'
+import { AiFillCodepenCircle } from 'react-icons/ai'
 
-function App() {
-  const isOnline = false
+const App = () => {
   return (
-    <>
-      {false}
-      {undefined}
-      {null}
-      {''}
-
-      {isOnline ? <p>Online</p> : <p>Offline</p>}
-
-      <ProductCard productObj={products[2]} individual={true} />
-      <ProductCard productObj={products[2]} individual={true} />
-      <ProductCard productObj={products[2]} individual={true} />
-      <ProductCard productObj={products[2]} individual={true} />
-      <ProductCard productObj={products[2]} individual={true} />
-      <ProductCard productObj={products[2]} individual={true} />
+    <div>
+      <h1 className={css.title}>HELLO</h1>
       <hr />
-      {/* {products.map((pr) => {
-        return <ProductCard productObj={pr} key={pr.id} id={pr.id} />
-      })} */}
-      {products.map((pr) => (
-        <ProductCard productObj={pr} key={pr.id} id={pr.id} />
-      ))}
-    </>
+      <TestCard>
+        <Button>default click</Button>
+        <Button variant='danger'>DELETE</Button>
+        <br />
+        <Button variant='info' radius sm>
+          info click
+        </Button>
+        <br />
+        <Button variant='info' sm>
+          new click
+        </Button>
+      </TestCard>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat quia cum eius quo
+        doloribus laudantium minima reprehenderit necessitatibus natus excepturi quas voluptas
+        voluptatum facere earum dolorem, molestias dolore. Deleniti, delectus.
+      </p>
+      <AiFillCodepenCircle className={css.icon} />
+    </div>
   )
 }
 
 export default App
 
-// const someFn = (params) => { return `Name: ${params.name}, age:${params.age}` }
-// someFn({name:'Alex',age:10})
-// someFn({age:2,name:'Bob'})
-// someFn(3)
-
-// const first = () => {
-//   // return 10 ? 'test' : 'NAN'
-//   return 0 && 'test'
-// }
+// const button = document.querySelector('button')
+// button.style.accentColor

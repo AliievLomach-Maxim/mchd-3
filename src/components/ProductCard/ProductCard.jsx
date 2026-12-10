@@ -1,9 +1,8 @@
 // const ProductCard = ({ individual, productObj }) => {
 const ProductCard = (props) => {
-  console.log('props', props)
   const { individual, productObj } = props
   return (
-    <div>
+    <div className='title'>
       {individual && <h1>TOP 1</h1>}
       <h1>Title: {productObj.title}</h1>
       {/* <p>{productObj.rating > 3 ? 'Nice' : 'So-so'}</p> */}
